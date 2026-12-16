@@ -1,0 +1,17 @@
+feedparser==6.0.14
+requests==2.34.2
+pandas==2.2.3
+PySide6
+PySide6-Addons
+umap-learn==0.6.0
+hdbscan==0.8.44
+sentence-transformers==6.3.0
+bertopic==0.17.4
+nltk==3.10.4
+datamapplot==0.7.3
+dask==2026.8.0
+presidio==2.2.366
+spacy==3.8.18
+spacy-curated-transformers==0.3.1
+ollama==0.6.5
+openai==3.66.0

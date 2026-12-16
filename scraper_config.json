@@ -1,0 +1,35 @@
+{
+    "_comment": "Las claves que empiezan por '_' son notas y el cargador debe ignorarlas.",
+    "id_offset": 0,
+    "main_topic": "Trump",
+    "current_dataset": "TrumpCountriesRecent",
+    "append": false,
+    "temporal_search": {
+        "active": false,
+        "_date_format": "YYYY-MM-DD",
+        "start_date": "2000-01-01",
+        "iterations": 1,
+        "delta": "days",
+        "_delta_options": [
+            "days",
+            "weeks",
+            "months",
+            "years"
+        ]
+    },
+    "theme_based_search": {
+        "active": true,
+        "subtopics": [
+            "Spain",
+            "Italy",
+            "Germany",
+            "Canada",
+            "Mexico",
+            "Israel",
+            "Russia",
+            "Iran",
+            "Morocco",
+            "Cuba"
+        ]
+    }
+}

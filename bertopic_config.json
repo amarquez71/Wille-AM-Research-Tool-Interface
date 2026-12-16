@@ -1,0 +1,74 @@
+{
+    "_comment": "Las claves que empiezan por '_' son notas y el cargador debe ignorarlas.",
+    "selection": {
+        "_comment": "Elige qué modelos y algoritmos usar en el pipeline.",
+        "anonymize_headlines": false,
+        "remove_anonymized_tags": false,
+        "llm_model_name": "qwen3:8b",
+        "model_name": "sentence-transformers/all-mpnet-base-v2",
+        "_model_name_options": [
+            "BAAI/bge-base-en-v1.5",
+            "BAAI/bge-small-en-v1.5",
+            "sentence-transformers/all-mpnet-base-v2"
+        ],
+        "dimensionality_reduction": "umap",
+        "_dimensionality_reduction_options": [
+            "umap",
+            "pca",
+            "none"
+        ],
+        "clustering": "kmeans",
+        "_clustering_options": [
+            "hdbscan",
+            "kmeans"
+        ]
+    },
+    "embedding_model": {
+        "_comment": "Configuraciones a la hora de crear los embeddings",
+        "normalize_embeddings": true
+    },
+    "umap": {
+        "_comment": "",
+        "n_neighbors": 30,
+        "n_components": 10,
+        "min_dist": 0.0,
+        "metric": "cosine",
+        "random_state": 42,
+        "low_memory": true
+    },
+    "pca": {
+        "_comment": "",
+        "n_components": 50,
+        "random_state": 42
+    },
+    "hdbscan": {
+        "_comment": "",
+        "min_cluster_size": 20,
+        "min_samples": 4,
+        "metric": "euclidean",
+        "cluster_selection_method": "leaf",
+        "_cluster_selection_method_options": [
+            "eom",
+            "leaf"
+        ]
+    },
+    "kmeans": {
+        "_comment": "",
+        "n_clusters": 10,
+        "init": "k-means++",
+        "_init_options": [
+            "k-means++",
+            "random"
+        ],
+        "random_state": 42
+    },
+    "vectorizer": {
+        "_comment": "",
+        "custom_stopwords": [],
+        "ngram_range": [
+            1,
+            2
+        ],
+        "lowercase": true
+    }
+}
